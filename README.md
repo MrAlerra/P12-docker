@@ -40,3 +40,10 @@ cd ../lamp     && docker build -t aramper2304/lamp:1.0 .
 ## Nota
 
 Lo recomendable en producción es un proceso por contenedor (Apache + PHP en uno y MariaDB en otro, unidos con Docker Compose). Aquí se juntan en una sola imagen para practicar la construcción con Dockerfile y el script de arranque.
+
+## Despliegue
+
+En el VPS se despliegan con Docker Compose (carpeta `despliegue`) detrás de Nginx Proxy Manager, con SSL de Let's Encrypt:
+
+- https://php.internet4all.es
+- https://lamp.internet4all.es
